@@ -105,3 +105,7 @@ xgb = XGBoostFraudDetector().train(features_df, features_df['is_fraud'])
 - [ ] React dashboard with real-time visualization
 - [ ] Docker Compose for full stack
 - [ ] Prometheus monitoring & alerting
+
+## Contributors
+
+- **Muhammad Taha Naeem** ([@mtahanaeem](https://github.com/mtahanaeem))
